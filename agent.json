@@ -1,0 +1,16 @@
+{
+    "name": "playwright-agent",
+    "description": "Agent with Playwright MCP server",
+    "model": "Qwen/Qwen3-8B",
+    "provider": "auto",
+    "endpointUrl": "http://localhost:11434/v1",
+    "servers": [
+        {
+            "type": "stdio",
+            "config": {
+                "command": "npx",
+                "args": ["@playwright/mcp@latest", "--headless"]
+            }
+        }
+    ]
+}
